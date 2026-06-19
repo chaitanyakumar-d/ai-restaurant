@@ -1,0 +1,5 @@
+# Indian Restaurant Catering Menu
+
+## Starters
+- Samosa: Spiced potato pastry. $2/pc.
+- Chicken Tikka: Grilled marinated chicken chunks. $12/plate.
